@@ -1,18 +1,18 @@
 {
-  "as_of": "2018-01-03",
+  "as_of": "2018-01-04",
   "buckets": [
     {
       "delay_bucket_days": -1,
       "delay_bucket": "early",
-      "orders": 39083,
-      "reviewed_orders": 38785,
+      "orders": 39349,
+      "reviewed_orders": 38822,
       "avg_review_score": 4.29,
       "one_star_share": 0.0637
     },
     {
       "delay_bucket_days": 0,
       "delay_bucket": "on the promised day",
-      "orders": 386,
+      "orders": 392,
       "reviewed_orders": 382,
       "avg_review_score": 3.87,
       "one_star_share": 0.1099
@@ -20,7 +20,7 @@
     {
       "delay_bucket_days": 1,
       "delay_bucket": "1 day late",
-      "orders": 274,
+      "orders": 283,
       "reviewed_orders": 273,
       "avg_review_score": 3.75,
       "one_star_share": 0.1282
@@ -52,34 +52,34 @@
     {
       "delay_bucket_days": 5,
       "delay_bucket": "5 days late",
-      "orders": 126,
-      "reviewed_orders": 122,
-      "avg_review_score": 2.43,
-      "one_star_share": 0.5
+      "orders": 130,
+      "reviewed_orders": 125,
+      "avg_review_score": 2.42,
+      "one_star_share": 0.496
     },
     {
       "delay_bucket_days": 6,
       "delay_bucket": "6 days late",
-      "orders": 115,
-      "reviewed_orders": 111,
-      "avg_review_score": 1.89,
-      "one_star_share": 0.6577
+      "orders": 119,
+      "reviewed_orders": 115,
+      "avg_review_score": 1.9,
+      "one_star_share": 0.6609
     },
     {
       "delay_bucket_days": 7,
       "delay_bucket": "7 days late",
-      "orders": 154,
-      "reviewed_orders": 149,
-      "avg_review_score": 2.16,
-      "one_star_share": 0.5503
+      "orders": 160,
+      "reviewed_orders": 155,
+      "avg_review_score": 2.15,
+      "one_star_share": 0.5484
     },
     {
       "delay_bucket_days": 8,
       "delay_bucket": "8 days late",
-      "orders": 84,
-      "reviewed_orders": 82,
+      "orders": 90,
+      "reviewed_orders": 88,
       "avg_review_score": 1.91,
-      "one_star_share": 0.6463
+      "one_star_share": 0.6477
     },
     {
       "delay_bucket_days": 9,
@@ -92,10 +92,10 @@
     {
       "delay_bucket_days": 10,
       "delay_bucket": "10 or more days late",
-      "orders": 500,
-      "reviewed_orders": 476,
+      "orders": 517,
+      "reviewed_orders": 493,
       "avg_review_score": 1.91,
-      "one_star_share": 0.6429
+      "one_star_share": 0.641
     }
   ],
   "months": [
@@ -153,11 +153,11 @@
     },
     {
       "purchase_month_key": 201711,
-      "late_rate": 0.088
+      "late_rate": 0.0919
     },
     {
       "purchase_month_key": 201712,
-      "late_rate": 0.0062
+      "late_rate": 0.0101
     },
     {
       "purchase_month_key": 201801,
