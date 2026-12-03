@@ -1,11 +1,11 @@
 {
-  "as_of": "2018-01-07",
+  "as_of": "2018-01-08",
   "buckets": [
     {
       "delay_bucket_days": -1,
       "delay_bucket": "early",
-      "orders": 39875,
-      "reviewed_orders": 39547,
+      "orders": 39892,
+      "reviewed_orders": 39613,
       "avg_review_score": 4.29,
       "one_star_share": 0.0641
     },
@@ -21,33 +21,33 @@
       "delay_bucket_days": 1,
       "delay_bucket": "1 day late",
       "orders": 294,
-      "reviewed_orders": 291,
+      "reviewed_orders": 293,
       "avg_review_score": 3.7,
-      "one_star_share": 0.1443
+      "one_star_share": 0.1433
     },
     {
       "delay_bucket_days": 2,
       "delay_bucket": "2 days late",
-      "orders": 186,
-      "reviewed_orders": 180,
-      "avg_review_score": 3.12,
-      "one_star_share": 0.2944
+      "orders": 187,
+      "reviewed_orders": 182,
+      "avg_review_score": 3.14,
+      "one_star_share": 0.2912
     },
     {
       "delay_bucket_days": 3,
       "delay_bucket": "3 days late",
-      "orders": 155,
-      "reviewed_orders": 153,
+      "orders": 157,
+      "reviewed_orders": 155,
       "avg_review_score": 2.68,
-      "one_star_share": 0.4379
+      "one_star_share": 0.4387
     },
     {
       "delay_bucket_days": 4,
       "delay_bucket": "4 days late",
-      "orders": 136,
-      "reviewed_orders": 129,
-      "avg_review_score": 2.53,
-      "one_star_share": 0.4806
+      "orders": 137,
+      "reviewed_orders": 130,
+      "avg_review_score": 2.52,
+      "one_star_share": 0.4769
     },
     {
       "delay_bucket_days": 5,
@@ -84,18 +84,18 @@
     {
       "delay_bucket_days": 9,
       "delay_bucket": "9 days late",
-      "orders": 70,
-      "reviewed_orders": 68,
-      "avg_review_score": 1.72,
-      "one_star_share": 0.7059
+      "orders": 71,
+      "reviewed_orders": 69,
+      "avg_review_score": 1.71,
+      "one_star_share": 0.7101
     },
     {
       "delay_bucket_days": 10,
       "delay_bucket": "10 or more days late",
-      "orders": 574,
-      "reviewed_orders": 549,
-      "avg_review_score": 1.87,
-      "one_star_share": 0.6485
+      "orders": 578,
+      "reviewed_orders": 553,
+      "avg_review_score": 1.86,
+      "one_star_share": 0.651
     }
   ],
   "months": [
@@ -153,11 +153,11 @@
     },
     {
       "purchase_month_key": 201711,
-      "late_rate": 0.1002
+      "late_rate": 0.101
     },
     {
       "purchase_month_key": 201712,
-      "late_rate": 0.0206
+      "late_rate": 0.0212
     },
     {
       "purchase_month_key": 201801,
