@@ -5,12 +5,12 @@ so it is billed nothing; the dollars are what the same work would cost on demand
 
 ## Build (latest prod dbt run)
 
-80 queries processed 120.15 MB and would bill 680.00 MB ($0.0041 per build).
+80 queries processed 119.95 MB and would bill 660.00 MB ($0.0039 per build).
 
 | dbt node | Queries | Processed | Billed |
 |---|---|---|---|
-| fct_orders | 5 | 26.84 MB | 70.00 MB |
-| fct_order_items | 5 | 12.42 MB | 70.00 MB |
+| fct_orders | 5 | 26.67 MB | 60.00 MB |
+| fct_order_items | 5 | 12.39 MB | 60.00 MB |
 | assert_raw_one_version_per_batch | 1 | 11.10 MB | 40.00 MB |
 | dim_customers | 3 | 8.66 MB | 10.00 MB |
 | relationships_fct_orders_customer_id__customer_id__ref_dim_cust | 1 | 4.84 MB | 20.00 MB |
