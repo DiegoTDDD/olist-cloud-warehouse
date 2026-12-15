@@ -12,3 +12,4 @@ warehouse/dbt_packages/
 !*.tfvars.example
 crash.log
 _site/
+.coverage
