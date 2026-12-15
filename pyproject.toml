@@ -27,6 +27,7 @@ warn_redundant_casts = true
 [tool.ruff]
 line-length = 120
 target-version = "py312"
+extend-exclude = [".github/scripts"]  # the audit script shared verbatim across the projects
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
