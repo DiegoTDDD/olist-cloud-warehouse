@@ -159,3 +159,7 @@ with gcloud credentials, `python -m pipeline.load_raw --project <id>` and `cd wa
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce),
 CC BY-NC-SA 4.0. The same data feeds [olist-analytics](https://github.com/DiegoTDDD/olist-analytics)
 (dbt on DuckDB) and [olist-ai-analyst](https://github.com/DiegoTDDD/olist-ai-analyst).
+
+## License
+
+[MIT](LICENSE)
