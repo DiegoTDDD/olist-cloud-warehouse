@@ -42,4 +42,4 @@ way; the bytes read are what scale with data volume.
 | raw | 8 | 41.25 MB |
 | staging | 7 | 0.00 MB |
 
-Total 74.59 MB, 0.7% of the sandbox's 10 GiB lifetime allowance.
+Total 74.60 MB, 0.7% of the sandbox's 10 GiB lifetime allowance.
