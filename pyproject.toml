@@ -8,6 +8,14 @@ requires-python = ">=3.12"
 testpaths = ["tests"]
 pythonpath = ["."]
 
+[tool.coverage.run]
+source = ["."]
+branch = true
+omit = ["tests/*", "*/tests/*", ".github/*", "scripts/*"]
+
+[tool.coverage.report]
+skip_covered = true
+
 [tool.mypy]
 python_version = "3.12"
 files = ["pipeline", "scripts"]

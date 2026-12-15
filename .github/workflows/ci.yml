@@ -26,7 +26,7 @@ jobs:
       - name: Download the source files (the replay tests run on the real data)
         run: bash scripts/download_data.sh
       - name: Unit tests (replay rebuilds the snapshot exactly, loader plans, contracts, billing, janitor)
-        run: pytest -q
+        run: pytest -q --cov --cov-report=term
       - name: dbt parses, every model and test compiles against the declared contracts
         working-directory: warehouse
         env:
