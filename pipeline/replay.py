@@ -128,7 +128,10 @@ class Snapshot:
         for r in self.rows["orders"]:
             for d in _event_days([r["order_purchase_timestamp"]] + [r[c] for c, _ in ORDER_EVENTS]):
                 self.order_days[d].append(r)
-            self.purchase_day[r["order_id"]] = _ts(r["order_purchase_timestamp"]).date()
+            purchased = _ts(r["order_purchase_timestamp"])
+            if purchased is None:
+                raise ValueError(f"order {r['order_id']} has no purchase timestamp")
+            self.purchase_day[r["order_id"]] = purchased.date()
         self.review_days: dict[dt.date, list[dict]] = defaultdict(list)
         for r in self.rows["order_reviews"]:
             for d in _event_days([r["review_creation_date"], r["review_answer_timestamp"]]):

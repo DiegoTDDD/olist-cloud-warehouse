@@ -49,7 +49,7 @@ def main() -> None:
     from google.cloud import bigquery
 
     client = bigquery.Client(project=args.project, location=args.location)
-    prints = {}
+    prints: dict[str, dict[str, tuple[int, int]]] = {}
     for side in (args.left, args.right):
         prints[side] = {}
         for model in MODELS:
