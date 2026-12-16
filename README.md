@@ -26,7 +26,9 @@ is a runbook. Infrastructure as code, keyless CI, contracts on every table, meas
 | Cost | Every query labelled; build and query bytes measured each deploy; 1 GB per-query guardrail |
 | Price | US$ 0: BigQuery sandbox, GitHub Actions |
 
-**Measured on every deploy** ([reports/cost.md](reports/cost.md); these numbers are from 2026-11-26):
+**Measured on every deploy**; the latest figures are always in [reports/cost.md](reports/cost.md) and move
+as the replay adds data. The table is the snapshot of 2026-11-26, on the full history before the
+replay began:
 
 | | |
 |---|---|
