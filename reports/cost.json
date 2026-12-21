@@ -1,82 +1,82 @@
 {
-  "run_at": "2026-12-20T15:16:08+00:00",
+  "run_at": "2026-12-21T18:56:30+00:00",
   "price_usd_per_tib": 6.25,
   "build": {
     "jobs": 80,
-    "bytes_processed": 128853706,
+    "bytes_processed": 129470470,
     "bytes_billed": 713031680,
-    "slot_ms": 66823
+    "slot_ms": 78696
   },
   "build_by_node": [
     {
       "node": "fct_orders",
       "jobs": 5,
-      "bytes_processed": 28915904,
+      "bytes_processed": 29092196,
       "bytes_billed": 73400320,
-      "slot_ms": 46140
+      "slot_ms": 49944
     },
     {
       "node": "fct_order_items",
       "jobs": 5,
-      "bytes_processed": 13306100,
+      "bytes_processed": 13360856,
       "bytes_billed": 73400320,
-      "slot_ms": 11597
+      "slot_ms": 17480
     },
     {
       "node": "assert_raw_one_version_per_batch",
       "jobs": 1,
-      "bytes_processed": 12072498,
+      "bytes_processed": 12168482,
       "bytes_billed": 41943040,
-      "slot_ms": 728
+      "slot_ms": 3090
     },
     {
       "node": "dim_customers",
       "jobs": 3,
       "bytes_processed": 9083385,
       "bytes_billed": 10485760,
-      "slot_ms": 1932
+      "slot_ms": 1718
     },
     {
       "node": "relationships_fct_orders_customer_id__customer_id__ref_dim_cust",
       "jobs": 1,
-      "bytes_processed": 5120706,
+      "bytes_processed": 5128628,
       "bytes_billed": 20971520,
-      "slot_ms": 142
+      "slot_ms": 165
     },
     {
       "node": "source_relationships_raw_order_items_order_id__order_id__source",
       "jobs": 1,
-      "bytes_processed": 4090608,
+      "bytes_processed": 4126342,
       "bytes_billed": 20971520,
-      "slot_ms": 330
+      "slot_ms": 206
     },
     {
       "node": "mart_monthly_kpis",
       "jobs": 3,
-      "bytes_processed": 3953210,
+      "bytes_processed": 3972005,
       "bytes_billed": 10485760,
-      "slot_ms": 737
+      "slot_ms": 1047
     },
     {
       "node": "assert_delivered_orders_have_a_delivery_date",
       "jobs": 1,
-      "bytes_processed": 3663714,
+      "bytes_processed": 3706691,
       "bytes_billed": 10485760,
-      "slot_ms": 150
+      "slot_ms": 138
     },
     {
       "node": "source_not_null_raw_customers_customer_id",
       "jobs": 1,
       "bytes_processed": 3380994,
       "bytes_billed": 10485760,
-      "slot_ms": 6
+      "slot_ms": 2
     },
     {
       "node": "source_unique_raw_customers_customer_id",
       "jobs": 1,
       "bytes_processed": 3380994,
       "bytes_billed": 10485760,
-      "slot_ms": 115
+      "slot_ms": 129
     },
     {
       "node": "not_null_stg_customers_customer_id",
@@ -90,161 +90,161 @@
       "jobs": 1,
       "bytes_processed": 3380994,
       "bytes_billed": 10485760,
-      "slot_ms": 95
+      "slot_ms": 88
     },
     {
       "node": "unique_dim_customers_customer_id",
       "jobs": 1,
       "bytes_processed": 3380994,
       "bytes_billed": 10485760,
-      "slot_ms": 104
+      "slot_ms": 114
     },
     {
       "node": "accepted_values_stg_orders_status__delivered__shipped__canceled",
       "jobs": 1,
-      "bytes_processed": 3295034,
+      "bytes_processed": 3335859,
       "bytes_billed": 10485760,
-      "slot_ms": 77
+      "slot_ms": 66
     },
     {
       "node": "assert_watermark_covers_the_loaded_batches",
       "jobs": 1,
-      "bytes_processed": 3039762,
+      "bytes_processed": 3074638,
       "bytes_billed": 20971520,
-      "slot_ms": 201
+      "slot_ms": 247
     },
     {
       "node": "dim_products",
       "jobs": 3,
       "bytes_processed": 2984520,
       "bytes_billed": 20971520,
-      "slot_ms": 889
+      "slot_ms": 1067
     },
     {
       "node": "assert_amounts_not_negative",
       "jobs": 1,
-      "bytes_processed": 2846232,
+      "bytes_processed": 2859248,
       "bytes_billed": 10485760,
-      "slot_ms": 115
+      "slot_ms": 77
     },
     {
       "node": "unique_stg_orders_order_id",
       "jobs": 1,
-      "bytes_processed": 2630418,
+      "bytes_processed": 2663430,
       "bytes_billed": 10485760,
-      "slot_ms": 187
+      "slot_ms": 172
     },
     {
       "node": "assert_money_reconciles",
       "jobs": 1,
-      "bytes_processed": 2603096,
+      "bytes_processed": 2615032,
       "bytes_billed": 20971520,
-      "slot_ms": 120
+      "slot_ms": 148
     },
     {
       "node": "assert_one_fact_row_per_order",
       "jobs": 1,
-      "bytes_processed": 2129386,
+      "bytes_processed": 2156110,
       "bytes_billed": 20971520,
-      "slot_ms": 157
+      "slot_ms": 239
     },
     {
       "node": "unique_fct_orders_order_id",
       "jobs": 1,
-      "bytes_processed": 1739712,
+      "bytes_processed": 1747634,
       "bytes_billed": 10485760,
-      "slot_ms": 121
+      "slot_ms": 127
     },
     {
       "node": "not_null_stg_products_product_id",
       "jobs": 1,
       "bytes_processed": 1670141,
       "bytes_billed": 20971520,
-      "slot_ms": 2
+      "slot_ms": 4
     },
     {
       "node": "unique_stg_products_product_id",
       "jobs": 1,
       "bytes_processed": 1670141,
       "bytes_billed": 20971520,
-      "slot_ms": 49
+      "slot_ms": 43
     },
     {
       "node": "mart_delivery_satisfaction",
       "jobs": 3,
-      "bytes_processed": 1302922,
+      "bytes_processed": 1310122,
       "bytes_billed": 10485760,
-      "slot_ms": 649
+      "slot_ms": 781
     },
     {
       "node": "source_not_null_raw_products_product_id",
       "jobs": 1,
       "bytes_processed": 1120334,
       "bytes_billed": 10485760,
-      "slot_ms": 8
+      "slot_ms": 2
     },
     {
       "node": "source_unique_raw_products_product_id",
       "jobs": 1,
       "bytes_processed": 1120334,
       "bytes_billed": 10485760,
-      "slot_ms": 43
+      "slot_ms": 54
     },
     {
       "node": "unique_dim_products_product_id",
       "jobs": 1,
       "bytes_processed": 1120334,
       "bytes_billed": 10485760,
-      "slot_ms": 46
+      "slot_ms": 45
     },
     {
       "node": "not_null_stg_products_category",
       "jobs": 1,
       "bytes_processed": 551090,
       "bytes_billed": 20971520,
-      "slot_ms": 16
+      "slot_ms": 10
     },
     {
       "node": "assert_is_delayed_matches_delay_days",
       "jobs": 1,
-      "bytes_processed": 419848,
+      "bytes_processed": 422233,
       "bytes_billed": 10485760,
-      "slot_ms": 144
+      "slot_ms": 56
     },
     {
       "node": "source_accepted_values_raw_order_reviews_review_score__false__1",
       "jobs": 1,
-      "bytes_processed": 406840,
+      "bytes_processed": 410816,
       "bytes_billed": 10485760,
-      "slot_ms": 95
+      "slot_ms": 107
     },
     {
       "node": "accepted_values_fct_orders_review_score__false__1__2__3__4__5",
       "jobs": 1,
-      "bytes_processed": 377568,
+      "bytes_processed": 380000,
       "bytes_billed": 10485760,
-      "slot_ms": 174
+      "slot_ms": 54
     },
     {
       "node": "dim_sellers",
       "jobs": 3,
       "bytes_processed": 176935,
       "bytes_billed": 10485760,
-      "slot_ms": 518
+      "slot_ms": 488
     },
     {
       "node": "source_not_null_raw_sellers_seller_id",
       "jobs": 1,
       "bytes_processed": 105230,
       "bytes_billed": 10485760,
-      "slot_ms": 7
+      "slot_ms": 18
     },
     {
       "node": "source_unique_raw_sellers_seller_id",
       "jobs": 1,
       "bytes_processed": 105230,
       "bytes_billed": 10485760,
-      "slot_ms": 7
+      "slot_ms": 8
     },
     {
       "node": "not_null_stg_sellers_seller_id",
@@ -258,35 +258,35 @@
       "jobs": 1,
       "bytes_processed": 105230,
       "bytes_billed": 10485760,
-      "slot_ms": 11
+      "slot_ms": 9
     },
     {
       "node": "unique_dim_sellers_seller_id",
       "jobs": 1,
       "bytes_processed": 105230,
       "bytes_billed": 10485760,
-      "slot_ms": 8
+      "slot_ms": 6
     },
     {
       "node": "unique_dim_dates_date_day",
       "jobs": 1,
       "bytes_processed": 8768,
       "bytes_billed": 10485760,
-      "slot_ms": 8
+      "slot_ms": 7
     },
     {
       "node": "source_not_null_raw_product_category_name_translation_product_c",
       "jobs": 1,
       "bytes_processed": 1347,
       "bytes_billed": 10485760,
-      "slot_ms": 6
+      "slot_ms": 2
     },
     {
       "node": "source_unique_raw_product_category_name_translation_product_cat",
       "jobs": 1,
       "bytes_processed": 1347,
       "bytes_billed": 10485760,
-      "slot_ms": 5
+      "slot_ms": 6
     },
     {
       "node": "unique_mart_monthly_kpis_purchase_month_key",
@@ -300,42 +300,42 @@
       "jobs": 1,
       "bytes_processed": 128,
       "bytes_billed": 20971520,
-      "slot_ms": 43
+      "slot_ms": 51
     },
     {
       "node": "unique_mart_delivery_satisfaction_delay_bucket_days",
       "jobs": 1,
       "bytes_processed": 96,
       "bytes_billed": 10485760,
-      "slot_ms": 6
+      "slot_ms": 5
     },
     {
       "node": "dim_dates",
       "jobs": 3,
       "bytes_processed": 0,
       "bytes_billed": 0,
-      "slot_ms": 638
-    },
-    {
-      "node": "source_not_null_raw_order_reviews_review_score",
-      "jobs": 1,
-      "bytes_processed": 0,
-      "bytes_billed": 0,
-      "slot_ms": 6
+      "slot_ms": 465
     },
     {
       "node": "source_not_null_raw_order_payments_order_id",
       "jobs": 1,
       "bytes_processed": 0,
       "bytes_billed": 0,
-      "slot_ms": 86
+      "slot_ms": 42
+    },
+    {
+      "node": "source_not_null_raw_order_reviews_review_score",
+      "jobs": 1,
+      "bytes_processed": 0,
+      "bytes_billed": 0,
+      "slot_ms": 5
     },
     {
       "node": "source_not_null_raw_order_items_order_id",
       "jobs": 1,
       "bytes_processed": 0,
       "bytes_billed": 0,
-      "slot_ms": 77
+      "slot_ms": 27
     },
     {
       "node": "source_not_null_raw_orders__batch",
@@ -345,28 +345,28 @@
       "slot_ms": 1
     },
     {
-      "node": "source_not_null_raw_orders_customer_id",
-      "jobs": 1,
-      "bytes_processed": 0,
-      "bytes_billed": 0,
-      "slot_ms": 76
-    },
-    {
       "node": "source_not_null_raw_orders_order_id",
       "jobs": 1,
       "bytes_processed": 0,
       "bytes_billed": 0,
-      "slot_ms": 80
+      "slot_ms": 46
     },
     {
-      "node": "stg_order_reviews",
+      "node": "source_not_null_raw_orders_customer_id",
+      "jobs": 1,
+      "bytes_processed": 0,
+      "bytes_billed": 0,
+      "slot_ms": 41
+    },
+    {
+      "node": "stg_order_payments",
       "jobs": 1,
       "bytes_processed": 0,
       "bytes_billed": 0,
       "slot_ms": 0
     },
     {
-      "node": "stg_order_payments",
+      "node": "stg_order_reviews",
       "jobs": 1,
       "bytes_processed": 0,
       "bytes_billed": 0,
@@ -394,14 +394,14 @@
       "slot_ms": 0
     },
     {
-      "node": "stg_products",
+      "node": "stg_sellers",
       "jobs": 1,
       "bytes_processed": 0,
       "bytes_billed": 0,
       "slot_ms": 0
     },
     {
-      "node": "stg_sellers",
+      "node": "stg_products",
       "jobs": 1,
       "bytes_processed": 0,
       "bytes_billed": 0,
@@ -412,21 +412,21 @@
       "jobs": 1,
       "bytes_processed": 0,
       "bytes_billed": 0,
-      "slot_ms": 6
+      "slot_ms": 5
     },
     {
       "node": "assert_delivery_after_purchase",
       "jobs": 1,
       "bytes_processed": 0,
       "bytes_billed": 0,
-      "slot_ms": 53
+      "slot_ms": 29
     },
     {
       "node": "assert_partitions_hold_every_month",
       "jobs": 1,
       "bytes_processed": 0,
       "bytes_billed": 0,
-      "slot_ms": 1
+      "slot_ms": 4
     }
   ],
   "benchmark": [
@@ -434,28 +434,28 @@
       "query": "one_month",
       "question": "GMV and orders in one month",
       "partitioned_bytes": 181056,
-      "unpartitioned_bytes": 1228016,
-      "bytes_saved": 0.8526
+      "unpartitioned_bytes": 1233608,
+      "bytes_saved": 0.8532
     },
     {
       "query": "one_state_quarter",
       "question": "Late rate in one state over a quarter",
-      "partitioned_bytes": 132111,
-      "unpartitioned_bytes": 1221890,
-      "bytes_saved": 0.8919
+      "partitioned_bytes": 137715,
+      "unpartitioned_bytes": 1227535,
+      "bytes_saved": 0.8878
     },
     {
       "query": "year_by_state",
       "question": "Orders by state for a year",
       "partitioned_bytes": 541212,
-      "unpartitioned_bytes": 614016,
-      "bytes_saved": 0.1186
+      "unpartitioned_bytes": 616812,
+      "bytes_saved": 0.1226
     },
     {
       "query": "full_history",
       "question": "Monthly late rate over the whole history (no filter: nothing to prune)",
-      "partitioned_bytes": 460512,
-      "unpartitioned_bytes": 460512,
+      "partitioned_bytes": 462609,
+      "unpartitioned_bytes": 462609,
       "bytes_saved": 0.0
     }
   ],
@@ -463,17 +463,17 @@
     {
       "dataset": "marts",
       "tables": 8,
-      "logical_bytes": 35443309
+      "logical_bytes": 35548735
     },
     {
       "dataset": "ops",
       "tables": 2,
-      "logical_bytes": 66843
+      "logical_bytes": 68624
     },
     {
       "dataset": "raw",
       "tables": 8,
-      "logical_bytes": 44373596
+      "logical_bytes": 44619128
     },
     {
       "dataset": "staging",
@@ -481,6 +481,6 @@
       "logical_bytes": 0
     }
   ],
-  "storage_bytes": 79883748,
-  "storage_share_of_sandbox": 0.007439753785729408
+  "storage_bytes": 80236487,
+  "storage_share_of_sandbox": 0.007472605165094137
 }
