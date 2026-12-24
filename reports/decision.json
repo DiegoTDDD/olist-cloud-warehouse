@@ -1,13 +1,13 @@
 {
-  "as_of": "2018-01-28",
+  "as_of": "2018-01-29",
   "buckets": [
     {
       "delay_bucket_days": -1,
       "delay_bucket": "early",
-      "orders": 43996,
-      "reviewed_orders": 43639,
+      "orders": 44024,
+      "reviewed_orders": 43719,
       "avg_review_score": 4.29,
-      "one_star_share": 0.0644
+      "one_star_share": 0.0645
     },
     {
       "delay_bucket_days": 0,
