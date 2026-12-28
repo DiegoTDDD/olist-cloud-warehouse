@@ -1,11 +1,11 @@
 {
-  "as_of": "2018-02-01",
+  "as_of": "2018-02-02",
   "buckets": [
     {
       "delay_bucket_days": -1,
       "delay_bucket": "early",
-      "orders": 44976,
-      "reviewed_orders": 44401,
+      "orders": 45230,
+      "reviewed_orders": 44717,
       "avg_review_score": 4.29,
       "one_star_share": 0.0647
     },
@@ -13,25 +13,25 @@
       "delay_bucket_days": 0,
       "delay_bucket": "on the promised day",
       "orders": 431,
-      "reviewed_orders": 423,
+      "reviewed_orders": 425,
       "avg_review_score": 3.86,
-      "one_star_share": 0.1111
+      "one_star_share": 0.1106
     },
     {
       "delay_bucket_days": 1,
       "delay_bucket": "1 day late",
-      "orders": 324,
-      "reviewed_orders": 322,
-      "avg_review_score": 3.65,
-      "one_star_share": 0.1491
+      "orders": 325,
+      "reviewed_orders": 323,
+      "avg_review_score": 3.66,
+      "one_star_share": 0.1486
     },
     {
       "delay_bucket_days": 2,
       "delay_bucket": "2 days late",
-      "orders": 206,
-      "reviewed_orders": 201,
+      "orders": 207,
+      "reviewed_orders": 202,
       "avg_review_score": 3.14,
-      "one_star_share": 0.2886
+      "one_star_share": 0.2871
     },
     {
       "delay_bucket_days": 3,
@@ -84,18 +84,18 @@
     {
       "delay_bucket_days": 9,
       "delay_bucket": "9 days late",
-      "orders": 77,
-      "reviewed_orders": 75,
-      "avg_review_score": 1.71,
-      "one_star_share": 0.72
+      "orders": 78,
+      "reviewed_orders": 76,
+      "avg_review_score": 1.7,
+      "one_star_share": 0.7237
     },
     {
       "delay_bucket_days": 10,
       "delay_bucket": "10 or more days late",
-      "orders": 834,
-      "reviewed_orders": 804,
+      "orders": 838,
+      "reviewed_orders": 808,
       "avg_review_score": 1.74,
-      "one_star_share": 0.6866
+      "one_star_share": 0.6881
     }
   ],
   "months": [
@@ -157,11 +157,15 @@
     },
     {
       "purchase_month_key": 201712,
-      "late_rate": 0.0637
+      "late_rate": 0.0648
     },
     {
       "purchase_month_key": 201801,
-      "late_rate": 0.0024
+      "late_rate": 0.0025
+    },
+    {
+      "purchase_month_key": 201802,
+      "late_rate": null
     }
   ]
 }
